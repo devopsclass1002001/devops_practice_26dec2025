@@ -1,0 +1,2 @@
+# devops_practice_26dec2025
+Pipeline_Practice
